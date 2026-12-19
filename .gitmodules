@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "Rcausality"]
+	path = Rcausality
+	url = https://github.com/kzst/rcausality
 [submodule "mfpp"]
 	path = mfpp
 	url = https://github.com/kzst/mfpp
